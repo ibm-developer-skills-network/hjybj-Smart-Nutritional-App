@@ -50,7 +50,7 @@ class ExtractIngredientsTool():
 
         # Call the model with the encoded image
         model = ModelInference(
-            model_id="meta-llama/llama-3-2-90b-vision-instruct",
+            model_id="meta-llama/llama-4-maverick-17b-128e-instruct-fp8",
             credentials=credentials,
             project_id=WATSONX_PROJECT_ID,
             params={"max_tokens": 300},
@@ -159,7 +159,7 @@ class NutrientAnalysisTool():
 
         # Call the model with the encoded image
         model = ModelInference(
-            model_id="meta-llama/llama-3-2-90b-vision-instruct",
+            model_id="meta-llama/llama-4-maverick-17b-128e-instruct-fp8",
             credentials=credentials,
             project_id=WATSONX_PROJECT_ID,
             params={"max_tokens": 300},

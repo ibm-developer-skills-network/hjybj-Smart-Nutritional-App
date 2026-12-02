@@ -28,7 +28,7 @@ for url in image_urls:
 print(f"Successfully encoded {len(encoded_images)} images.\n")
 
 # Setup model
-model_id = "meta-llama/llama-3-2-90b-vision-instruct"
+model_id = "meta-llama/llama-4-maverick-17b-128e-instruct-fp8"
 project_id = "skills-network"
 params = TextChatParameters()
 
